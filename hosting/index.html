@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https://images.unsplash.com https://firebasestorage.googleapis.com https://*.googleusercontent.com; connect-src 'self' https://firestore.googleapis.com https://firebasestorage.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://brasilapi.com.br https://viacep.com.br; frame-src 'self' https://accounts.google.com https://*.firebaseapp.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
+    <meta name="theme-color" content="#286352" />
+    <title>Plataforma de Gestão de Demandas &amp; Assistência Social</title>
+    <meta name="description" content="Plataforma de gestão de demandas e assistência social com controle de acesso, trilha de auditoria e conformidade LGPD." />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png" />
+    <link rel="apple-touch-icon" href="./favicon-32x32.png" />
+    <meta property="og:title" content="Plataforma de Gestão de Demandas &amp; Assistência Social" />
+    <meta property="og:description" content="Gestão de demandas assistenciais com controle de acesso, auditoria e conformidade LGPD." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="./assets/index-BedgjlNa.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B34L3dby.css" />
+    <style>
+      #boot {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #f8fafc;
+        font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+        animation: boot-failsafe 0.4s ease 12s forwards;
+      }
+      #boot.gone { opacity: 0; pointer-events: none; transition: opacity 0.3s ease; }
+      @keyframes boot-failsafe { to { opacity: 0; visibility: hidden; pointer-events: none; } }
+      .boot-card { text-align: center; }
+      .boot-card img { width: 54px; height: 54px; border-radius: 14px; box-shadow: 0 10px 24px rgba(40, 99, 82, 0.18); }
+      .boot-card h1 { margin: 16px 0 4px; font-size: 17px; font-weight: 800; color: #0f172a; letter-spacing: -0.01em; }
+      .boot-card p { margin: 0; font-size: 12.5px; color: #64748b; }
+      .boot-bar { width: 168px; height: 3px; margin: 20px auto 0; background: #e2e8f0; border-radius: 3px; overflow: hidden; }
+      .boot-bar span { display: block; width: 40%; height: 100%; background: #286352; border-radius: 3px; animation: boot-slide 1.1s ease-in-out infinite; }
+      @keyframes boot-slide { 0% { transform: translateX(-110%); } 100% { transform: translateX(300%); } }
+      @media (prefers-reduced-motion: reduce) { .boot-bar span { animation: none; width: 100%; } }
+      .boot-nojs { position: fixed; inset: 0; z-index: 10000; display: flex; align-items: center; justify-content: center; background: #f8fafc; color: #334155; font: 600 14px 'Plus Jakarta Sans', system-ui, sans-serif; text-align: center; padding: 24px; }
+    </style>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased font-['Plus_Jakarta_Sans',sans-serif]">
+    <div id="boot" role="status" aria-live="polite">
+      <div class="boot-card">
+        <img src="./icon.svg" alt="" width="54" height="54" />
+        <h1>Rede de Cuidado</h1>
+        <p>Gestão de Demandas &amp; Assistência Social</p>
+        <div class="boot-bar" aria-hidden="true"><span></span></div>
+      </div>
+    </div>
+    <div id="root"></div>
+    <noscript>
+      <div class="boot-nojs">Este sistema requer JavaScript. Ative o JavaScript no seu navegador para continuar.</div>
+    </noscript>
+    <script src="./boot.js"></script>
+  </body>
+</html>
